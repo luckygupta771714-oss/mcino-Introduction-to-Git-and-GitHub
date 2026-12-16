@@ -12,5 +12,5 @@ Input:
 Output
    simple interest = p*t*r
 ```
-
+some fixes
 _© 2022 XYZ, Inc._
